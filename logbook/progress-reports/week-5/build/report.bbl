@@ -1,0 +1,489 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{Fabrycky_2007}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=39723e14fd88c7d767c636f143321bb6}{%
+           family={Fabrycky},
+           familyi={F\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1eb728ea8648b5eaf5ef61846f262239}{%
+           family={Tremaine},
+           familyi={T\bibinitperiod},
+           given={Scott},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {American Astronomical Society}%
+      }
+      \strng{namehash}{2fbe10752eeaca56688da55f5c7c197e}
+      \strng{fullhash}{2fbe10752eeaca56688da55f5c7c197e}
+      \strng{fullhashraw}{2fbe10752eeaca56688da55f5c7c197e}
+      \strng{bibnamehash}{2fbe10752eeaca56688da55f5c7c197e}
+      \strng{authorbibnamehash}{2fbe10752eeaca56688da55f5c7c197e}
+      \strng{authornamehash}{2fbe10752eeaca56688da55f5c7c197e}
+      \strng{authorfullhash}{2fbe10752eeaca56688da55f5c7c197e}
+      \strng{authorfullhashraw}{2fbe10752eeaca56688da55f5c7c197e}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1538-4357}
+      \field{journaltitle}{The Astrophysical Journal}
+      \field{month}{11}
+      \field{number}{2}
+      \field{title}{Shrinking Binary and Planetary Orbits by Kozai Cycles with Tidal Friction}
+      \field{volume}{669}
+      \field{year}{2007}
+      \field{pages}{1298\bibrangedash 1315}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1086/521702
+      \endverb
+      \verb{urlraw}
+      \verb http://dx.doi.org/10.1086/521702
+      \endverb
+      \verb{url}
+      \verb http://dx.doi.org/10.1086/521702
+      \endverb
+    \endentry
+    \entry{naoz2016}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=bf5a8e1dfbfab20352dc99fcd61b3df0}{%
+           family={Naoz},
+           familyi={N\bibinitperiod},
+           given={Smadar},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bf5a8e1dfbfab20352dc99fcd61b3df0}
+      \strng{fullhash}{bf5a8e1dfbfab20352dc99fcd61b3df0}
+      \strng{fullhashraw}{bf5a8e1dfbfab20352dc99fcd61b3df0}
+      \strng{bibnamehash}{bf5a8e1dfbfab20352dc99fcd61b3df0}
+      \strng{authorbibnamehash}{bf5a8e1dfbfab20352dc99fcd61b3df0}
+      \strng{authornamehash}{bf5a8e1dfbfab20352dc99fcd61b3df0}
+      \strng{authorfullhash}{bf5a8e1dfbfab20352dc99fcd61b3df0}
+      \strng{authorfullhashraw}{bf5a8e1dfbfab20352dc99fcd61b3df0}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annual Review of Astronomy and Astrophysics}
+      \field{title}{The Eccentric {Kozai-Lidov} Effect and Its Applications}
+      \field{volume}{54}
+      \field{year}{2016}
+      \field{pages}{441\bibrangedash 489}
+      \range{pages}{49}
+      \verb{doi}
+      \verb 10.1146/annurev-astro-081915-023315
+      \endverb
+    \endentry
+    \entry{Petrovich_2015}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9ad8cf25c0fe73c2cb1cd364e1cd9194}{%
+           family={Petrovich},
+           familyi={P\bibinitperiod},
+           given={Cristobal},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {American Astronomical Society}%
+      }
+      \strng{namehash}{9ad8cf25c0fe73c2cb1cd364e1cd9194}
+      \strng{fullhash}{9ad8cf25c0fe73c2cb1cd364e1cd9194}
+      \strng{fullhashraw}{9ad8cf25c0fe73c2cb1cd364e1cd9194}
+      \strng{bibnamehash}{9ad8cf25c0fe73c2cb1cd364e1cd9194}
+      \strng{authorbibnamehash}{9ad8cf25c0fe73c2cb1cd364e1cd9194}
+      \strng{authornamehash}{9ad8cf25c0fe73c2cb1cd364e1cd9194}
+      \strng{authorfullhash}{9ad8cf25c0fe73c2cb1cd364e1cd9194}
+      \strng{authorfullhashraw}{9ad8cf25c0fe73c2cb1cd364e1cd9194}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1538-4357}
+      \field{journaltitle}{The Astrophysical Journal}
+      \field{month}{1}
+      \field{number}{1}
+      \field{title}{STEADY-STATE PLANET MIGRATION BY THE KOZAI-LIDOV MECHANISM IN STELLAR BINARIES}
+      \field{volume}{799}
+      \field{year}{2015}
+      \field{pages}{27}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/0004-637x/799/1/27
+      \endverb
+      \verb{urlraw}
+      \verb http://dx.doi.org/10.1088/0004-637X/799/1/27
+      \endverb
+      \verb{url}
+      \verb http://dx.doi.org/10.1088/0004-637X/799/1/27
+      \endverb
+    \endentry
+    \entry{Storch_2016}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=1fb7c327d6a034de1b11995d1a2da270}{%
+           family={Storch},
+           familyi={S\bibinitperiod},
+           given={Natalia\bibnamedelima I.},
+           giveni={N\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=85918652d801b5d285299e8f9e2cf626}{%
+           family={Lai},
+           familyi={L\bibinitperiod},
+           given={Dong},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aaaaf48159e48aef3eb71625333c8f1e}{%
+           family={Anderson},
+           familyi={A\bibinitperiod},
+           given={Kassandra\bibnamedelima R.},
+           giveni={K\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press (OUP)}%
+      }
+      \strng{namehash}{90a746419ebb7744ad7a1949713506fb}
+      \strng{fullhash}{06dd5f659468a4430fdc3c487abcedfc}
+      \strng{fullhashraw}{06dd5f659468a4430fdc3c487abcedfc}
+      \strng{bibnamehash}{06dd5f659468a4430fdc3c487abcedfc}
+      \strng{authorbibnamehash}{06dd5f659468a4430fdc3c487abcedfc}
+      \strng{authornamehash}{90a746419ebb7744ad7a1949713506fb}
+      \strng{authorfullhash}{06dd5f659468a4430fdc3c487abcedfc}
+      \strng{authorfullhashraw}{06dd5f659468a4430fdc3c487abcedfc}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1365-2966}
+      \field{journaltitle}{Monthly Notices of the Royal Astronomical Society}
+      \field{month}{11}
+      \field{number}{4}
+      \field{title}{Dynamics of stellar spin driven by planets undergoing Lidov–Kozai migration: paths to spin–orbit misalignment}
+      \field{volume}{465}
+      \field{year}{2016}
+      \field{pages}{3927\bibrangedash 3942}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1093/mnras/stw3018
+      \endverb
+      \verb{urlraw}
+      \verb http://dx.doi.org/10.1093/mnras/stw3018
+      \endverb
+      \verb{url}
+      \verb http://dx.doi.org/10.1093/mnras/stw3018
+      \endverb
+    \endentry
+    \entry{wu2003}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=eaa5059a622db4d57937a40a6771cb30}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Yanqin},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b3fb753642a35b869a9a248efcdcb3e8}{%
+           family={Murray},
+           familyi={M\bibinitperiod},
+           given={Norman},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f0e3b483292e27b07d3f6a4140a32ff6}
+      \strng{fullhash}{f0e3b483292e27b07d3f6a4140a32ff6}
+      \strng{fullhashraw}{f0e3b483292e27b07d3f6a4140a32ff6}
+      \strng{bibnamehash}{f0e3b483292e27b07d3f6a4140a32ff6}
+      \strng{authorbibnamehash}{f0e3b483292e27b07d3f6a4140a32ff6}
+      \strng{authornamehash}{f0e3b483292e27b07d3f6a4140a32ff6}
+      \strng{authorfullhash}{f0e3b483292e27b07d3f6a4140a32ff6}
+      \strng{authorfullhashraw}{f0e3b483292e27b07d3f6a4140a32ff6}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astrophysical Journal}
+      \field{number}{1}
+      \field{title}{Planet Migration and Binary Companions: The Case of {HD} 80606b}
+      \field{volume}{589}
+      \field{year}{2003}
+      \field{pages}{605\bibrangedash 614}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1086/374598
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{Fabrycky_2007}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=39723e14fd88c7d767c636f143321bb6}{%
+           family={Fabrycky},
+           familyi={F\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1eb728ea8648b5eaf5ef61846f262239}{%
+           family={Tremaine},
+           familyi={T\bibinitperiod},
+           given={Scott},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {American Astronomical Society}%
+      }
+      \strng{namehash}{2fbe10752eeaca56688da55f5c7c197e}
+      \strng{fullhash}{2fbe10752eeaca56688da55f5c7c197e}
+      \strng{fullhashraw}{2fbe10752eeaca56688da55f5c7c197e}
+      \strng{bibnamehash}{2fbe10752eeaca56688da55f5c7c197e}
+      \strng{authorbibnamehash}{2fbe10752eeaca56688da55f5c7c197e}
+      \strng{authornamehash}{2fbe10752eeaca56688da55f5c7c197e}
+      \strng{authorfullhash}{2fbe10752eeaca56688da55f5c7c197e}
+      \strng{authorfullhashraw}{2fbe10752eeaca56688da55f5c7c197e}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1538-4357}
+      \field{journaltitle}{The Astrophysical Journal}
+      \field{month}{11}
+      \field{number}{2}
+      \field{title}{Shrinking Binary and Planetary Orbits by Kozai Cycles with Tidal Friction}
+      \field{volume}{669}
+      \field{year}{2007}
+      \field{pages}{1298\bibrangedash 1315}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1086/521702
+      \endverb
+      \verb{urlraw}
+      \verb http://dx.doi.org/10.1086/521702
+      \endverb
+      \verb{url}
+      \verb http://dx.doi.org/10.1086/521702
+      \endverb
+    \endentry
+    \entry{naoz2016}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=bf5a8e1dfbfab20352dc99fcd61b3df0}{%
+           family={Naoz},
+           familyi={N\bibinitperiod},
+           given={Smadar},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bf5a8e1dfbfab20352dc99fcd61b3df0}
+      \strng{fullhash}{bf5a8e1dfbfab20352dc99fcd61b3df0}
+      \strng{fullhashraw}{bf5a8e1dfbfab20352dc99fcd61b3df0}
+      \strng{bibnamehash}{bf5a8e1dfbfab20352dc99fcd61b3df0}
+      \strng{authorbibnamehash}{bf5a8e1dfbfab20352dc99fcd61b3df0}
+      \strng{authornamehash}{bf5a8e1dfbfab20352dc99fcd61b3df0}
+      \strng{authorfullhash}{bf5a8e1dfbfab20352dc99fcd61b3df0}
+      \strng{authorfullhashraw}{bf5a8e1dfbfab20352dc99fcd61b3df0}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annual Review of Astronomy and Astrophysics}
+      \field{title}{The Eccentric {Kozai-Lidov} Effect and Its Applications}
+      \field{volume}{54}
+      \field{year}{2016}
+      \field{pages}{441\bibrangedash 489}
+      \range{pages}{49}
+      \verb{doi}
+      \verb 10.1146/annurev-astro-081915-023315
+      \endverb
+    \endentry
+    \entry{Petrovich_2015}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9ad8cf25c0fe73c2cb1cd364e1cd9194}{%
+           family={Petrovich},
+           familyi={P\bibinitperiod},
+           given={Cristobal},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {American Astronomical Society}%
+      }
+      \strng{namehash}{9ad8cf25c0fe73c2cb1cd364e1cd9194}
+      \strng{fullhash}{9ad8cf25c0fe73c2cb1cd364e1cd9194}
+      \strng{fullhashraw}{9ad8cf25c0fe73c2cb1cd364e1cd9194}
+      \strng{bibnamehash}{9ad8cf25c0fe73c2cb1cd364e1cd9194}
+      \strng{authorbibnamehash}{9ad8cf25c0fe73c2cb1cd364e1cd9194}
+      \strng{authornamehash}{9ad8cf25c0fe73c2cb1cd364e1cd9194}
+      \strng{authorfullhash}{9ad8cf25c0fe73c2cb1cd364e1cd9194}
+      \strng{authorfullhashraw}{9ad8cf25c0fe73c2cb1cd364e1cd9194}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1538-4357}
+      \field{journaltitle}{The Astrophysical Journal}
+      \field{month}{1}
+      \field{number}{1}
+      \field{title}{STEADY-STATE PLANET MIGRATION BY THE KOZAI-LIDOV MECHANISM IN STELLAR BINARIES}
+      \field{volume}{799}
+      \field{year}{2015}
+      \field{pages}{27}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/0004-637x/799/1/27
+      \endverb
+      \verb{urlraw}
+      \verb http://dx.doi.org/10.1088/0004-637X/799/1/27
+      \endverb
+      \verb{url}
+      \verb http://dx.doi.org/10.1088/0004-637X/799/1/27
+      \endverb
+    \endentry
+    \entry{Storch_2016}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=1fb7c327d6a034de1b11995d1a2da270}{%
+           family={Storch},
+           familyi={S\bibinitperiod},
+           given={Natalia\bibnamedelima I.},
+           giveni={N\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=85918652d801b5d285299e8f9e2cf626}{%
+           family={Lai},
+           familyi={L\bibinitperiod},
+           given={Dong},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aaaaf48159e48aef3eb71625333c8f1e}{%
+           family={Anderson},
+           familyi={A\bibinitperiod},
+           given={Kassandra\bibnamedelima R.},
+           giveni={K\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press (OUP)}%
+      }
+      \strng{namehash}{90a746419ebb7744ad7a1949713506fb}
+      \strng{fullhash}{06dd5f659468a4430fdc3c487abcedfc}
+      \strng{fullhashraw}{06dd5f659468a4430fdc3c487abcedfc}
+      \strng{bibnamehash}{06dd5f659468a4430fdc3c487abcedfc}
+      \strng{authorbibnamehash}{06dd5f659468a4430fdc3c487abcedfc}
+      \strng{authornamehash}{90a746419ebb7744ad7a1949713506fb}
+      \strng{authorfullhash}{06dd5f659468a4430fdc3c487abcedfc}
+      \strng{authorfullhashraw}{06dd5f659468a4430fdc3c487abcedfc}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1365-2966}
+      \field{journaltitle}{Monthly Notices of the Royal Astronomical Society}
+      \field{month}{11}
+      \field{number}{4}
+      \field{title}{Dynamics of stellar spin driven by planets undergoing Lidov–Kozai migration: paths to spin–orbit misalignment}
+      \field{volume}{465}
+      \field{year}{2016}
+      \field{pages}{3927\bibrangedash 3942}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1093/mnras/stw3018
+      \endverb
+      \verb{urlraw}
+      \verb http://dx.doi.org/10.1093/mnras/stw3018
+      \endverb
+      \verb{url}
+      \verb http://dx.doi.org/10.1093/mnras/stw3018
+      \endverb
+    \endentry
+    \entry{wu2003}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=eaa5059a622db4d57937a40a6771cb30}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Yanqin},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b3fb753642a35b869a9a248efcdcb3e8}{%
+           family={Murray},
+           familyi={M\bibinitperiod},
+           given={Norman},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f0e3b483292e27b07d3f6a4140a32ff6}
+      \strng{fullhash}{f0e3b483292e27b07d3f6a4140a32ff6}
+      \strng{fullhashraw}{f0e3b483292e27b07d3f6a4140a32ff6}
+      \strng{bibnamehash}{f0e3b483292e27b07d3f6a4140a32ff6}
+      \strng{authorbibnamehash}{f0e3b483292e27b07d3f6a4140a32ff6}
+      \strng{authornamehash}{f0e3b483292e27b07d3f6a4140a32ff6}
+      \strng{authorfullhash}{f0e3b483292e27b07d3f6a4140a32ff6}
+      \strng{authorfullhashraw}{f0e3b483292e27b07d3f6a4140a32ff6}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astrophysical Journal}
+      \field{number}{1}
+      \field{title}{Planet Migration and Binary Companions: The Case of {HD} 80606b}
+      \field{volume}{589}
+      \field{year}{2003}
+      \field{pages}{605\bibrangedash 614}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1086/374598
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

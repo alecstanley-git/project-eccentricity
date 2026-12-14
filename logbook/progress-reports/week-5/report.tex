@@ -1,0 +1,139 @@
+% ==========================================
+% PREAMBLE: Document Configuration
+% ==========================================
+\documentclass[11pt, a4paper]{article} % Font size and paper type
+
+% --- Core Layout & Language ---
+\usepackage[utf8]{inputenc}       % Input encoding for special characters
+\usepackage[margin=1in]{geometry}  % 1-inch margins on all sides
+\usepackage[english]{babel}       % Language settings
+\usepackage{parskip}              % Adds space between paragraphs, removes indentation
+
+% --- Visual & Typography ---
+\usepackage{microtype}            % Improves character spacing and text justification
+\usepackage{graphicx}             % Essential for embedding external images
+\usepackage{booktabs}             % Generates professional, clean academic tables
+\usepackage{csquotes}             % Context-aware quotation marks (needed by biblatex-apa)
+\usepackage[style=apa, backend=biber]{biblatex} % APA citations and reference list
+\addbibresource{references.bib}   % Bibliography database
+\usepackage{hyperref}             % Enables clickable hyperlinks within the PDF
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  filecolor=magenta,
+  urlcolor=cyan,
+  citecolor=blue!50!black,
+}
+
+% --- Mathematics & Engineering ---
+\usepackage{amsmath, amssymb, amsthm} % Advanced math typesetting and symbols
+
+% --- Code Snippets ---
+\usepackage{listings}             % Alternative: Use 'minted' package for premium color syntax highlighting
+\usepackage{xcolor}
+\lstset{
+  frame=single,                 % Adds a frame around code snippets
+  basicstyle=\ttfamily\small,   % Uses monospaced typewriter font
+  keywordstyle=\color{blue},    % Standard programming language keywords
+  commentstyle=\color{gray},    % Code comments styling
+  breaklines=true               % Automatically wraps long lines of code
+}
+
+% ==========================================
+% DOCUMENT METADATA
+% ==========================================
+\title{\textbf{Week 5 Progress Report} \\ \large Spin-Orbit Misalignments of Hot Jupiters around Old Stars}
+\author{Alec Stanley \\ \small School of Physics and Astronomy, Monash University \\ \small Supervisor: Dr.\ Evgeni Grishin}
+\date{\today}                     % Dynamically inserts today's date
+
+% ==========================================
+% MAIN CONTENT
+% ==========================================
+\begin{document}
+
+\maketitle                        % Generates the title block
+
+\section{Aims and Objectives}
+
+The overall aim is to explain how hot Jupiters end up on orbits tilted relative to their host star's spin, particularly around old stars. The objectives are to:
+\begin{itemize}
+  \item build a fast and extensible code that evolves the long-term (secular) orbits of hierarchical triple systems, such as a star and planet orbited by a distant companion star;
+  \item validate the code by reproducing published results for the planet HD~80606b (\cite{wu2003});
+  \item use it to study how spin-orbit misalignments develop over long timescales.
+\end{itemize}
+
+\section{Background and Methodology}
+
+\subsection{Physical Picture}
+
+A hot Jupiter is a gas giant of roughly Jupiter's mass that orbits extremely close to its host star. Many of these systems, such as HD~80606b, show a spin-orbit misalignment: the star's rotation axis is tilted relative to the orbital axis of the planet.
+
+Such a phenomenon is difficult to explain if we assume the gas giant was formed in-place and evolved into such a shape naturally and without outside interference. This is due to the basic assumption that, due to the conservation of angular momentum, planets coalescing out of the same protoplanetary disk as their host star will inherit the same rotational direction and plane. Any deviation from this would indicate a more violent history where something interferes and breaks the symmetry.
+
+The Kozai-Lidov mechanism, first developed for asteroids perturbed by Jupiter, was later proposed as a driver of these misalignments in highly eccentric systems (\cite{naoz2016}). In its simplest form the inner body is a test particle and the outer orbit is highly inclined to the inner one, and in this quadrupole approximation the problem has an analytical solution. Later work relaxes these assumptions, for example the higher-order octupole approximation, which allows far more extreme eccentricities. Tidal effects at close distances can also cause a resulting torque on the inner orbit which causes the planet's orbit to decay, known as Kozai migration (\cite{wu2003}).
+
+Old stars are of particular interest, since these orbits are expected to decay early, so misaligned hot Jupiters around old stars suggest either weaker effects than anticipated or that the conditions for migration arose later, for example when a third body entered the system.
+
+\subsection{Secular Approach and the SecuLab Code}
+
+The Kozai-Lidov mechanism was developed by assuming that the timescale of the orbit perturbations is much longer than the period of the orbit. Thus, by averaging over the fast orbital motion, only slow changes in the orbit's overall shape and orientation are followed. The timescale of the perturbations is known as the Kozai timescale.
+
+Each orbit is described by two vectors: the dimensionless angular momentum $\vec{j} = \sqrt{1-e^2}\,\hat{j}$, which is normal to the orbital plane, and the eccentricity vector $\vec{e}$, which points to pericentre and has length $e$. To lowest (quadrupole) order, and with the outer orbit fixed, the orbit-averaged Hamiltonian of the inner orbit is
+% Vector form as in Tremaine, Touma & Kazandjian (2009) and Liu, Munoz & Lai (2015); consider citing one of these
+\begin{equation}
+  \mathcal{H}_\mathrm{quad} = \frac{1}{8}\left[1 - 6e^2 - 3\left(\vec{j}\cdot\hat{n}\right)^2 + 15\left(\vec{e}\cdot\hat{n}\right)^2\right],
+\end{equation}
+where $\hat{n}$ is the unit normal of the outer orbit (\cite{naoz2016}). SecuLab integrates the resulting equations of motion,
+\begin{align}
+  \frac{d\vec{j}}{d\tau} &= -\left(\vec{j}\times\nabla_{\vec{j}}\mathcal{H} + \vec{e}\times\nabla_{\vec{e}}\mathcal{H}\right), \\
+  \frac{d\vec{e}}{d\tau} &= -\left(\vec{j}\times\nabla_{\vec{e}}\mathcal{H} + \vec{e}\times\nabla_{\vec{j}}\mathcal{H}\right),
+\end{align}
+where $\mathcal{H} = \mathcal{H}_\mathrm{quad} + \mathcal{H}_\mathrm{oct}$ and $\tau = t/t_\mathrm{K}$ is time in Kozai timescales. At quadrupole order $\vec{j}\cdot\hat{n} = \sqrt{1-e^2}\cos i$ is conserved, so the eccentricity can only grow as the inclination $i$ falls. The octupole term $\mathcal{H}_\mathrm{oct}$ is smaller by a factor $\epsilon_\mathrm{oct} = \left[(m_0 - m_1)/(m_0 + m_1)\right](a/a_\mathrm{out})\,e_\mathrm{out}/(1 - e_\mathrm{out}^2)$, where $m_0$ and $m_1$ are the star and planet masses, $a$ is the planet's semi-major axis, and $a_\mathrm{out}$ and $e_\mathrm{out}$ belong to the companion's orbit ($\epsilon_\mathrm{oct} \approx 0.003$ for HD~80606), but it breaks this conservation and can flip the orbit.
+
+Evgeni's original code integrates these equations with extra short-range effects, such as tides and dissipation, and can model HD~80606b. My goal is a more robust object-oriented rewrite that reproduces his results and is ready for additions such as spin effects.
+
+\section{Investigations and Progress to Date}
+
+The leading theory for HD~80606b is that it formed on a wide orbit ($\sim$5 AU, astronomical units), was pushed to extreme eccentricity by the Kozai-Lidov mechanism from a stellar companion some 1000 AU away, and then had its orbit shrunk by tidal friction (\cite{wu2003}).
+
+During my own research, I also discovered the paper by \textcite{Storch_2016} which uses the same setup as other codes (see \cite{Fabrycky_2007} and \cite{Petrovich_2015}) but explores spin effects more closely. I expect this paper to become much more relevant as I expand my code beyond Evgeni's original scope.
+
+\subsection{Code Rewrite}
+
+My rewrite is fully object-oriented and stores each orbit as the vectors $\vec{j}$ and $\vec{e}$. So far it includes only the quadrupole and octupole terms, with the outer orbit fixed (the test-particle assumption), which I will relax as I extend the code. A test suite checks that the integration preserves $\vec{j}\cdot\vec{e} = 0$ and $j^2 + e^2 = 1$, reproduces the analytic maximum eccentricity $e_\mathrm{max} = \sqrt{1 - \tfrac{5}{3}\cos^2 i_0}$, and shows no eccentricity growth below the critical inclination of $39.2^\circ$.
+
+Preliminary profiling shows that a large proportion of the runtime goes to calculating vector cross products with the NumPy library. Evgeni's original code spends $\sim$63\% of its runtime on them when modelling HD~80606b, so this is the first bottleneck I will optimise.
+
+\subsection{Replicating HD~80606b}
+
+As per Evgeni's code, the initial conditions for setting up HD~80606b are:
+
+\begin{itemize}
+  \item A 1.1 solar mass star with a 7.8 Jupiter mass planet at 5 AU ($e=0.1$), inclined at $85.6^\circ$ to a 1.1 solar mass companion at 1000 AU ($e=0.5$)
+  \item Integrated for 50 Kozai timescales
+\end{itemize}
+
+Figure \ref{fig:hd80606b} shows these regular Kozai-Lidov cycles. We can see about 13 cycles over 440 Myr, and a period of approximately 34 Myr. The eccentricity rises from 0.1 to near 1 each time the inclination drops from 85.6$^\circ$ to 40$^\circ$.
+
+As expected, the orbit does not shrink without tides.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics{figures/hd80606b_evolution.pdf} % natural size: sized in Python (11pt text), don't add width=
+  \caption{Secular evolution of HD~80606b under the quadrupole and octupole Kozai--Lidov torques from its stellar companion, using the initial conditions of \textcite{wu2003}. Top: eccentricity $e$ of the planet's orbit. Bottom: inclination $i$ of the planet's orbit relative to the companion's orbit. No tides or other short-range effects are included yet.}
+  \label{fig:hd80606b}
+\end{figure}
+
+\section{Difficulties}
+
+While there are many papers on the Kozai-Lidov effect at least to the scope I have achieved so far, the codes used for these simulations are lightly documented. So far, the only code I have looked at for reference is Evgeni's. Understanding the existing code, how it matches to physical effects in papers, and trying to form an understanding of the system has taken most of the 2--3 weeks I have worked on this so far, as is indicated by my logbook.
+
+I have also been limited by time, with exams until mid November.
+
+\section{Future Plans}
+
+The goal for now is to finish replicating HD~80606b by adding short-range effects as in Evgeni's code and letting the outer orbit evolve. Success looks like matching the final orbit in \cite{wu2003} which I am targeting to have completed before Christmas. During that development I will also make strides in program performance (the cross product issue, for example). Beyond this, Evgeni and I discussed adding full dissipation effects beyond his original code (\cite{Petrovich_2015}) and then exploring spin effects (\cite{Storch_2016}).
+
+\printbibliography                % References section
+
+\end{document}
