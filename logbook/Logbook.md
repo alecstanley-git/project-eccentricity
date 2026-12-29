@@ -38,3 +38,10 @@
 - As of today I have built a program which can simulate the evolution of two secular orbits with quadrupole and octupole effects.
 - I expect the remainder of this component to be quick, since all the groundwork is laid and the rest is mostly a matter of copying what Evgeni has already done by simply adding lines to add the different physical effects.
 - This week about 10 hours was altogether spent getting to this point.
+
+### 27/12/26 (End Week 7) - Replication agreeing to within 1%
+
+- I have now been able to model HD80606 as per Evgeni's code to agreement within 1% (determined when the planet's semimajor axis hits 2 au).
+- My code now also includes back-reaction for the outer orbit, short range effects, single averaging correction, and Evgeni's tidal dissipation.
+- I have spent nearly 20 hours reaching this point, and this could have been completed earlier in the month but other commitments ended up taking more of my time. Nevertheless, the time frame so far leaves me with plenty of time to start going beyond the original scope of Evgeni's work.
+- I will start to look into implementing full dissipation and looking into ways in which my current code could be improved. Something else I want to do is to better document my code, probably using something like `pydocs` at least, and I want to be able to reference all my code with respect to the original papers the physics comes from. Evgeni does a decent job of this already.
