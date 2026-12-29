@@ -7,8 +7,9 @@
 
 ## Current Tasks
 - [x] Set up Slack
-- [ ] Replicate Evgeni's plots using his GitHub code
-- [ ] Research Wu & Murray 2003.
+- [x] Replicate Evgeni's plots using his GitHub code
+- [x] Research Wu & Murray 2003.
+- [ ] Look into code improvements - dissipation
 
 ### 05/11/26 - Preliminary Preparation and Research
 
